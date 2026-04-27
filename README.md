@@ -72,4 +72,7 @@ This project is for educational and research purposes.
 ## 👨‍💻 Developer
 
 Suraj Chaudhary, Abhijeet Singh
+
+---
+
 Final Year Computer Science Students
